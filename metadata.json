@@ -1,0 +1,7 @@
+{
+  "name": "RouteZen",
+  "description": "An AI-powered mobility platform for Kerala cities like Kochi and Thiruvananthapuram, featuring traffic prediction, smart route planning, and public transport analytics using Gemini and Google Maps.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
